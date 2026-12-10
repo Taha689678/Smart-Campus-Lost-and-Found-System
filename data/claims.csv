@@ -1,0 +1,5 @@
+claimId,itemId,claimantName,claimantId,contact,proofDescription,submitDate,status,adminNote,isSample
+CLM-2001,ITM-1001,Hassan Raza,CS-2023-045,hassan.r@campus.edu,Initials H.R. scratched lightly inside the battery cover.,2026-12-06,Approved,Verified initials on calculator back.,1
+CLM-2002,ITM-1003,Usman Ali,EE-2022-112,usman.a@campus.edu,North Hostel Room 312 resident; key tag matches hostel register.,2026-12-05,Returned,Returned to student after ID verification.,1
+CLM-2003,ITM-1002,Fatima Noor,CS-2024-019,fatima.n@campus.edu,Blue CS department lanyard with card number ending in 019.,2026-12-08,Pending,,1
+CLM-2004,ITM-1008,Omar Farooq,BBA-2023-088,omar.f@campus.edu,Steel bottle has a green mountain sticker and small dent at base.,2026-12-10,Pending,,1

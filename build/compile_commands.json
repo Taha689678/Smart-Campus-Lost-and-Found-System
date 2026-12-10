@@ -1,0 +1,92 @@
+[
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\SmartCampusLostAndFound_autogen\\mocs_compilation.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\mocs_compilation.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/mocs_compilation.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/SmartCampusLostAndFound_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\src\\storage\\CsvStorage.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\storage\\CsvStorage.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/storage/CsvStorage.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/src/storage/CsvStorage.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\src\\services\\SmartMatcher.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\services\\SmartMatcher.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/services/SmartMatcher.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/src/services/SmartMatcher.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\src\\services\\CampusService.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\services\\CampusService.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/services/CampusService.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/src/services/CampusService.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\src\\main.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\main.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/main.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\src\\ui\\TreeVisualizerWidget.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\ui\\TreeVisualizerWidget.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/ui/TreeVisualizerWidget.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/src/ui/TreeVisualizerWidget.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\src\\ui\\Dialogs.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\ui\\Dialogs.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/ui/Dialogs.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/src/ui/Dialogs.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\src\\ui\\DsaLabWidget.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\ui\\DsaLabWidget.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/ui/DsaLabWidget.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/src/ui/DsaLabWidget.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\src\\ui\\MainWindow.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\ui\\MainWindow.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/ui/MainWindow.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/src/ui/MainWindow.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtCore -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include -external:ID:\\Qt\\6.8.3\\msvc2022_64\\mkspecs\\win32-msvc -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtGui -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtWidgets -external:ID:\\Qt\\6.8.3\\msvc2022_64\\include\\QtSvg -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 -Zc:__cplusplus -permissive- -utf-8 /FoCMakeFiles\\SmartCampusLostAndFound.dir\\SmartCampusLostAndFound_autogen\\3YJK5W5UP7\\qrc_resources.cpp.obj /FdCMakeFiles\\SmartCampusLostAndFound.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusLostAndFound_autogen\\3YJK5W5UP7\\qrc_resources.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir/SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusTests_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 /FoCMakeFiles\\SmartCampusTests.dir\\SmartCampusTests_autogen\\mocs_compilation.cpp.obj /FdCMakeFiles\\SmartCampusTests.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusTests_autogen\\mocs_compilation.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/build/SmartCampusTests_autogen/mocs_compilation.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusTests.dir/SmartCampusTests_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusTests_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 /FoCMakeFiles\\SmartCampusTests.dir\\src\\storage\\CsvStorage.cpp.obj /FdCMakeFiles\\SmartCampusTests.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\storage\\CsvStorage.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/storage/CsvStorage.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusTests.dir/src/storage/CsvStorage.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusTests_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 /FoCMakeFiles\\SmartCampusTests.dir\\src\\services\\SmartMatcher.cpp.obj /FdCMakeFiles\\SmartCampusTests.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\services\\SmartMatcher.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/services/SmartMatcher.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusTests.dir/src/services/SmartMatcher.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusTests_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 /FoCMakeFiles\\SmartCampusTests.dir\\src\\services\\CampusService.cpp.obj /FdCMakeFiles\\SmartCampusTests.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\src\\services\\CampusService.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/src/services/CampusService.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusTests.dir/src/services/CampusService.cpp.obj"
+},
+{
+  "directory": "D:/DSA/Smart Campus Found and Lost System/build",
+  "command": "C:\\PROGRA~1\\MIB055~1\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -I\"D:\\DSA\\Smart Campus Found and Lost System\\build\\SmartCampusTests_autogen\\include\" -I\"D:\\DSA\\Smart Campus Found and Lost System\\src\" /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /W4 /utf-8 /FoCMakeFiles\\SmartCampusTests.dir\\tests\\TestSuite.cpp.obj /FdCMakeFiles\\SmartCampusTests.dir\\ /FS -c \"D:\\DSA\\Smart Campus Found and Lost System\\tests\\TestSuite.cpp\"",
+  "file": "D:/DSA/Smart Campus Found and Lost System/tests/TestSuite.cpp",
+  "output": "D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusTests.dir/tests/TestSuite.cpp.obj"
+}
+]

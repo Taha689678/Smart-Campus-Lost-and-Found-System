@@ -1,0 +1,6 @@
+set(__QT_DEPLOY_TARGET_SmartCampusLostAndFound_FILE D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound.exe)
+set(__QT_DEPLOY_TARGET_SmartCampusLostAndFound_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_SmartCampusLostAndFound_RUNTIME_DLLS D:/Qt/6.8.3/msvc2022_64/bin/Qt6Widgets.dll;D:/Qt/6.8.3/msvc2022_64/bin/Qt6Svg.dll;D:/Qt/6.8.3/msvc2022_64/bin/Qt6Gui.dll;D:/Qt/6.8.3/msvc2022_64/bin/Qt6Core.dll)
+set(__QT_DEPLOY_TARGET_SmartCampusTests_FILE D:/DSA/Smart Campus Found and Lost System/build/SmartCampusTests.exe)
+set(__QT_DEPLOY_TARGET_SmartCampusTests_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_SmartCampusTests_RUNTIME_DLLS )

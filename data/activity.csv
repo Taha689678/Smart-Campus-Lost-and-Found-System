@@ -1,0 +1,4 @@
+actionType,description,timestamp,actor,undoable,hasBeforeItem,beforeItemCsv,hasAfterItem,afterItemCsv,isSample
+AddItem,[Sample] Added Lost item ITM-1004 (Dell XPS 13 Laptop),2026-12-06 10:15,Student,0,0,,0,,1
+SubmitClaim,[Sample] Submitted claim CLM-2003 for ITM-1002,2026-12-08 13:40,Student,0,0,,0,,1
+MarkReturned,[Sample] Marked ITM-1003 (Hostel Room Keychain) as Returned,2026-12-09 16:05,Admin,0,0,,0,,1

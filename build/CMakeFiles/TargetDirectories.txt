@@ -1,0 +1,8 @@
+D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound.dir
+D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusTests.dir
+D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/edit_cache.dir
+D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/rebuild_cache.dir
+D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound_autogen_timestamp_deps.dir
+D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusLostAndFound_autogen.dir
+D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusTests_autogen_timestamp_deps.dir
+D:/DSA/Smart Campus Found and Lost System/build/CMakeFiles/SmartCampusTests_autogen.dir

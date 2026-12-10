@@ -1,0 +1,54 @@
+# ninja log v6
+115	1310	8186357275258995	SmartCampusTests_autogen/mocs_compilation.cpp	c085ffac398d5c9
+13038	18867	8186357395454538	CMakeFiles/SmartCampusLostAndFound.dir/src/services/SmartMatcher.cpp.obj	9f5f95e293e81d44
+115	1310	8186357275258995	SmartCampusTests_autogen/timestamp	c085ffac398d5c9
+115	1310	8186357275258995	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusTests_autogen/timestamp	c085ffac398d5c9
+1317	1777	8186357278244546	CMakeFiles/SmartCampusTests.dir/SmartCampusTests_autogen/mocs_compilation.cpp.obj	a83cb1723b875b76
+13065	24956	8186357395719496	CMakeFiles/SmartCampusLostAndFound.dir/src/ui/TreeVisualizerWidget.cpp.obj	8e7f5305185c1647
+115	1310	8186357275258995	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusTests_autogen/mocs_compilation.cpp	c085ffac398d5c9
+1336	6045	8186357278435310	CMakeFiles/SmartCampusTests.dir/src/services/SmartMatcher.cpp.obj	65fc14c9aebc7912
+1327	8633	8186357278336278	CMakeFiles/SmartCampusTests.dir/src/storage/CsvStorage.cpp.obj	5b274df513d55000
+1345	8693	8186357278521203	CMakeFiles/SmartCampusTests.dir/src/services/CampusService.cpp.obj	911275d64efc60ff
+1356	11968	8186357278619005	CMakeFiles/SmartCampusTests.dir/tests/TestSuite.cpp.obj	d8c69cefe6a1cc7c
+11968	12350	8186357384760183	SmartCampusTests.exe	b98ad0818e8f8a75
+248	908	8186397175442701	SmartCampusLostAndFound_autogen/timestamp	8af54ebdc59d9284
+248	908	8186397175442701	SmartCampusLostAndFound_autogen/mocs_compilation.cpp	8af54ebdc59d9284
+248	908	8186397175442701	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/timestamp	8af54ebdc59d9284
+248	908	8186397175442701	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/mocs_compilation.cpp	8af54ebdc59d9284
+1398	1688	8186362150235746	SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp	a8a1e04a66c56bc1
+1398	1688	8186362150235746	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp	a8a1e04a66c56bc1
+13047	24480	8186357395549001	CMakeFiles/SmartCampusLostAndFound.dir/src/services/CampusService.cpp.obj	3f3c847e91be37aa
+13029	24551	8186357395366235	CMakeFiles/SmartCampusLostAndFound.dir/src/storage/CsvStorage.cpp.obj	332d24c3311ec1df
+1711	3211	8186362150815281	CMakeFiles/SmartCampusLostAndFound.dir/SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp.obj	1d41835c5278b6c4
+13018	27204	8186357395252329	CMakeFiles/SmartCampusLostAndFound.dir/SmartCampusLostAndFound_autogen/mocs_compilation.cpp.obj	a69dcd073893f6a3
+238	12561	8186397816711468	CMakeFiles/SmartCampusLostAndFound.dir/src/main.cpp.obj	69a9e17cb5175fe1
+18867	31089	8186357453745996	CMakeFiles/SmartCampusLostAndFound.dir/src/ui/Dialogs.cpp.obj	4f40938d1f20a24b
+191	1211	8186398417588753	SmartCampusLostAndFound.exe	729efc916af52b87
+1689	22033	8186362150591255	CMakeFiles/SmartCampusLostAndFound.dir/src/ui/DsaLabWidget.cpp.obj	15797da8ca3a8fc0
+1701	23023	8186362150718855	CMakeFiles/SmartCampusLostAndFound.dir/src/ui/MainWindow.cpp.obj	e46a47a6c8e014b7
+256	689	8186400154477454	SmartCampusLostAndFound_autogen/timestamp	8af54ebdc59d9284
+256	689	8186400154477454	SmartCampusLostAndFound_autogen/mocs_compilation.cpp	8af54ebdc59d9284
+256	689	8186400154477454	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/timestamp	8af54ebdc59d9284
+256	689	8186400154477454	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/mocs_compilation.cpp	8af54ebdc59d9284
+294	709	8186400154875413	SmartCampusTests_autogen/timestamp	c085ffac398d5c9
+294	709	8186400154875413	SmartCampusTests_autogen/mocs_compilation.cpp	c085ffac398d5c9
+294	709	8186400154875413	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusTests_autogen/timestamp	c085ffac398d5c9
+294	709	8186400154875413	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusTests_autogen/mocs_compilation.cpp	c085ffac398d5c9
+255	2107	8186417440532202	SmartCampusLostAndFound_autogen/timestamp	8af54ebdc59d9284
+255	2107	8186417440532202	SmartCampusLostAndFound_autogen/mocs_compilation.cpp	8af54ebdc59d9284
+255	2107	8186417440532202	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/timestamp	8af54ebdc59d9284
+255	2107	8186417440532202	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/mocs_compilation.cpp	8af54ebdc59d9284
+2112	2599	8186417462741567	SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp	a8a1e04a66c56bc1
+2112	2599	8186417462741567	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp	a8a1e04a66c56bc1
+2628	3552	8186417464263687	CMakeFiles/SmartCampusLostAndFound.dir/SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp.obj	1d41835c5278b6c4
+2600	13437	8186417463978016	CMakeFiles/SmartCampusLostAndFound.dir/src/main.cpp.obj	69a9e17cb5175fe1
+2614	15918	8186417464123480	CMakeFiles/SmartCampusLostAndFound.dir/src/ui/MainWindow.cpp.obj	e46a47a6c8e014b7
+166	427	8186424263903110	SmartCampusLostAndFound_autogen/timestamp	8af54ebdc59d9284
+166	427	8186424263903110	SmartCampusLostAndFound_autogen/mocs_compilation.cpp	8af54ebdc59d9284
+166	427	8186424263903110	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/timestamp	8af54ebdc59d9284
+166	427	8186424263903110	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/mocs_compilation.cpp	8af54ebdc59d9284
+430	665	8186424268422970	SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp	a8a1e04a66c56bc1
+430	665	8186424268422970	D:/DSA/Smart Campus Found and Lost System/build/SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp	a8a1e04a66c56bc1
+686	1213	8186424269107621	CMakeFiles/SmartCampusLostAndFound.dir/SmartCampusLostAndFound_autogen/3YJK5W5UP7/qrc_resources.cpp.obj	1d41835c5278b6c4
+666	16958	8186424268901727	CMakeFiles/SmartCampusLostAndFound.dir/src/ui/DsaLabWidget.cpp.obj	15797da8ca3a8fc0
+676	17786	8186424269003130	CMakeFiles/SmartCampusLostAndFound.dir/src/ui/MainWindow.cpp.obj	e46a47a6c8e014b7
