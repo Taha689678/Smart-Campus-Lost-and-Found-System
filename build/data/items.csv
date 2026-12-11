@@ -1,9 +1,11 @@
 id,name,category,description,location,reportDate,type,status,reporterName,reporterContact,isSample
 ITM-1004,Dell XPS 13 Laptop,Electronics,Silver aluminum body with university robotics club sticker on lid and USB-C charger.,Engineering Block Lab 204,2026-12-06,Lost,Active,Ayesha Khan,ayesha.k@campus.edu,1
-ITM-1002,University Student ID Card,ID Cards & Wallets,Blue lanyard with smart campus card belonging to CS Department.,Central Library 2nd Floor,2026-12-07,Found,Active,Library Helpdesk,library@campus.edu,1
+ITM-1002,University Student ID Card,ID Cards & Wallets,Blue lanyard with smart campus card belonging to CS Department.,Central Library 2nd Floor,2026-12-07,Found,Claimed,Library Helpdesk,library@campus.edu,1
 ITM-1007,Silver Laptop in Grey Sleeve,Electronics,13-inch silver ultrabook with robotics decal found inside grey padded sleeve.,Engineering Block Corridor,2026-12-07,Found,Active,Bilal Ahmed,bilal.a@campus.edu,1
-ITM-1001,Casio fx-991EX Scientific Calculator,Books & Stationery,Black scientific calculator with initials H.R. written on back cover.,Main Auditorium Hall A,2026-12-05,Found,Claimed,Security Desk,security@campus.edu,1
+ITM-1001,Casio fx-991EX Scientific Calculator,Books & Stationery,Black scientific calculator with initials H.R. written on back cover.,Main Auditorium Hall A,2026-12-05,Found,Returned,Security Desk,security@campus.edu,1
 ITM-1006,Black Leather Wallet,ID Cards & Wallets,"Bifold wallet containing metro card and cafeteria voucher, no cash.",Student Cafeteria,2026-12-08,Lost,Active,Zainab Tariq,zainab.t@campus.edu,1
 ITM-1003,Hostel Room Keychain (Room 312),Keys & Access,Two brass keys on a green rubber fob marked North Hostel.,Sports Complex Gate,2026-12-04,Found,Returned,Campus Guard,guard@campus.edu,1
 ITM-1005,Data Structures & Algorithms Textbook,Books & Stationery,Hardcover Cormen textbook with yellow sticky tabs on Chapters 10-12.,CS Department Seminar Room,2026-12-09,Lost,Active,Hamza Raza,hamza.r@campus.edu,1
-ITM-1008,Navy Blue Backpack,Bags & Accessories,Water-resistant backpack with steel water bottle in side pocket.,Central Library Reading Room,2026-12-09,Found,Active,Sana Malik,sana.m@campus.edu,1
+ITM-1008,Navy Blue Backpack,Bags & Accessories,Water-resistant backpack with steel water bottle in side pocket.,Central Library Reading Room,2026-12-09,Found,Claimed,Sana Malik,sana.m@campus.edu,1
+ITM-1009,watch,Electronics,,library ground,2026-12-11,Lost,Active,Abrar,maliktaha983@gmail.com,0
+ITM-1010,watch,Electronics,,librry ground,2026-12-11,Found,Active,Taha,anonymous03477@gmail.com,0
