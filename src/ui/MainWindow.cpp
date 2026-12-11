@@ -208,24 +208,33 @@ void MainWindow::setupShell() {
 
     // Main Stacked Pages (15 screens)
     stack_ = new QStackedWidget(rightCol);
-    stack_->addWidget(buildLoginPage());                                     // 0: Login
-    stack_->addWidget(buildDashboardPage());                                 // 1: Dashboard
-    stack_->addWidget(buildItemBrowsePage("Lost", lostView_, false));        // 2: Lost Items
-    stack_->addWidget(buildItemBrowsePage("Found", foundView_, false));      // 3: Found Items
-    stack_->addWidget(buildReportItemPage("Lost", reportLostForm_));         // 4: Report Lost
-    stack_->addWidget(buildReportItemPage("Found", reportFoundForm_));       // 5: Report Found
-    stack_->addWidget(buildItemDetailsPage());                               // 6: Item Details
-    stack_->addWidget(buildSearchMatchesPage());                             // 7: Search & Smart Matches
-    stack_->addWidget(buildSubmitClaimPage());                               // 8: Submit Claim
-    stack_->addWidget(buildMyClaimsPage());                                  // 9: My Claims
-    stack_->addWidget(buildAdminClaimsPage());                               // 10: Admin Claims
-    stack_->addWidget(buildItemBrowsePage("All", adminItemsView_, true));    // 11: Admin Item Management
-    stack_->addWidget(buildActivityUndoPage());                              // 12: Activity & Undo
+    // Each page sits in a scroll area so that on short windows / high display scaling
+    // the content scrolls instead of being squeezed (which clipped text and fields).
+    auto addPage = [this](QWidget* page) {
+        auto* scroll = new QScrollArea(stack_);
+        scroll->setFrameShape(QFrame::NoFrame);
+        scroll->setWidgetResizable(true);
+        scroll->setWidget(page);
+        stack_->addWidget(scroll);
+    };
+    addPage(buildLoginPage());                                               // 0: Login
+    addPage(buildDashboardPage());                                           // 1: Dashboard
+    addPage(buildItemBrowsePage("Lost", lostView_, false));                  // 2: Lost Items
+    addPage(buildItemBrowsePage("Found", foundView_, false));                // 3: Found Items
+    addPage(buildReportItemPage("Lost", reportLostForm_));                   // 4: Report Lost
+    addPage(buildReportItemPage("Found", reportFoundForm_));                 // 5: Report Found
+    addPage(buildItemDetailsPage());                                         // 6: Item Details
+    addPage(buildSearchMatchesPage());                                       // 7: Search & Smart Matches
+    addPage(buildSubmitClaimPage());                                         // 8: Submit Claim
+    addPage(buildMyClaimsPage());                                            // 9: My Claims
+    addPage(buildAdminClaimsPage());                                         // 10: Admin Claims
+    addPage(buildItemBrowsePage("All", adminItemsView_, true));              // 11: Admin Item Management
+    addPage(buildActivityUndoPage());                                        // 12: Activity & Undo
     dsaLab_ = new DsaLabWidget(service_, stack_);
     connect(dsaLab_, &DsaLabWidget::notifyUser, this, [this](const QString& m, bool err) { showToast(m, err); });
     connect(dsaLab_, &DsaLabWidget::campusDataModified, this, [this]() { refreshAllViews(); });
-    stack_->addWidget(dsaLab_);                                              // 13: DSA Lab
-    stack_->addWidget(buildStatsAboutPage());                                // 14: Statistics & About
+    addPage(dsaLab_);                                                        // 13: DSA Lab
+    addPage(buildStatsAboutPage());                                          // 14: Statistics & About
 
     auto* stackWrap = new QVBoxLayout();
     stackWrap->setContentsMargins(24, 14, 24, 20);
